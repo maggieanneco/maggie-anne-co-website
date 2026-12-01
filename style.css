@@ -385,3 +385,28 @@ h1,h2,h3{color:#625D4F}
   color:#FFF9F4;
   border-bottom-color:#F3E5E2;
 }
+
+/* Services page: echo the homepage mauve-rose process section */
+.services-page .section.mauve{
+  background:#A8757E;
+  color:#FFF9F4;
+}
+.services-page .section.mauve h2,
+.services-page .section.mauve h3{
+  color:#FFF9F4;
+}
+.services-page .service-heading-light .eyebrow,
+.services-page .service-heading-light .service-script{
+  color:#F3E5E2;
+}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{
+  background:linear-gradient(145deg,#EAD6D8 0%,#D6B1B1 100%);
+  color:#625D4F;
+  border:1px solid #A8757E;
+  box-shadow:0 4px 0 #A8757E35;
+}
+.services-page .service-card .card-kicker,
+.services-page .service-card .card-doodle{
+  color:#A8757E;
+}
