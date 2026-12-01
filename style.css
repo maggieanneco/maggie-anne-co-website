@@ -440,3 +440,26 @@ h1,h2,h3{color:#625D4F}
 .services-page .offer-stamp::after{
   color:#F3E5E2;
 }
+
+/* Launch Celebration: mauve feature panel with an ivory, sage-and-cocoa badge */
+.services-page .founding-offer{
+  background:#A8757E;
+  color:#FFF9F4;
+}
+.services-page .founding-offer h2{
+  color:#FFF9F4;
+}
+.services-page .founding-offer .eyebrow,
+.services-page .founding-offer .offer-price,
+.services-page .founding-offer .offer-footnote{
+  color:#F3E5E2;
+}
+.services-page .offer-stamp{
+  background:#FFF9F4;
+  color:#625D4F;
+  border:2px solid #A5AD91;
+  box-shadow:0 5px 0 #625D4F;
+}
+.services-page .offer-stamp::after{
+  color:#A5AD91;
+}
