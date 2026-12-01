@@ -410,3 +410,33 @@ h1,h2,h3{color:#625D4F}
 .services-page .service-card .card-doodle{
   color:#A8757E;
 }
+
+/* Services palette adjustment: keep Creative Design cocoa and feature mauve in Launch Celebration */
+.services-page .section.mauve{
+  background:#625D4F;
+  color:#FFF9F4;
+}
+.services-page .section.mauve h2,
+.services-page .section.mauve h3{
+  color:#FFF9F4;
+}
+.services-page .service-heading-light .eyebrow,
+.services-page .service-heading-light .service-script{
+  color:#E7DED0;
+}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{
+  background:linear-gradient(145deg,#F0DDDA 0%,#E7DED0 100%);
+  color:#625D4F;
+  border:1px solid #D6B1B1;
+  box-shadow:0 4px 0 #A8757E35;
+}
+.services-page .offer-stamp{
+  background:#A8757E;
+  color:#FFF9F4;
+  border:2px solid #D6B1B1;
+  box-shadow:0 5px 0 #514B43;
+}
+.services-page .offer-stamp::after{
+  color:#F3E5E2;
+}
