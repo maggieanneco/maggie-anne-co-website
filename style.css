@@ -512,3 +512,9 @@ h1,h2,h3{color:#625D4F}
   color:#A8757E;
   border-color:#D6B1B1;
 }
+
+
+/* Homepage hero headline: blush script accent for “feels like you” */
+.home-page .home-hero h1 .script-accent{
+  color:#D6B1B1;
+}
