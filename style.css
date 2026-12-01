@@ -115,3 +115,26 @@
 .offer-cta .get-designing-btn:hover{background:var(--cream);transform:translateY(-3px);box-shadow:0 7px 0 #342a3025,0 13px 25px #342a3025}
 .offer-cta .get-designing-btn:hover:after{transform:rotate(18deg) scale(1.15)}
 @media(prefers-reduced-motion:reduce){.offer-cta .get-designing-btn,.offer-cta .get-designing-btn:after{transition:none}}
+
+
+/* Homepage palette preview: soft olive sage, dusty blush, and warm earthy neutrals */
+.home-page{
+  --plum:#59634F;
+  --rose:#D6B1B1;
+  --cream:#E7DED0;
+  --mauve:#68745B;
+  --paper:#FFF9F4;
+  --ink:#514B43;
+  --sage:#A5AD91;
+  --butter:#E8D7B5;
+  --lilac:#DDE2D2;
+}
+.home-page .showcase-web{background:linear-gradient(150deg,#FFF9F4 0 55%,#E7DED0 55%)}
+.home-page .showcase-design{background:linear-gradient(145deg,#FFF9F4 0 55%,#DDE2D2 55%)}
+.home-page .name-tag-top{background:linear-gradient(120deg,#68745B,#879276)}
+.home-page .name-tag-main{color:#514B43}
+.home-page .name-tag-main span{color:#B98286}
+.home-page .name-tag-underline{color:#B98286}
+.home-page .name-tag-underline span{background:#B98286}
+.home-page .name-tag-bottom{background:linear-gradient(90deg,#D6B1B1,#E5C9C5)}
+.home-page .sparkle{text-shadow:0 0 7px #fff8,0 0 18px #D6B1B188}
