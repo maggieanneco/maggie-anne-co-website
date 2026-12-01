@@ -138,3 +138,38 @@
 .home-page .name-tag-underline span{background:#B98286}
 .home-page .name-tag-bottom{background:linear-gradient(90deg,#D6B1B1,#E5C9C5)}
 .home-page .sparkle{text-shadow:0 0 7px #fff8,0 0 18px #D6B1B188}
+
+
+/* Services page palette test: smoky olive-brown, restrained sage, dusty blush */
+.services-page{
+  --plum:#625D4F;
+  --rose:#D6B1B1;
+  --cream:#E7DED0;
+  --mauve:#70765F;
+  --paper:#FFF9F4;
+  --ink:#514B43;
+  --sage:#A5AD91;
+  --butter:#E8D7B5;
+  --lilac:#DDE2D2;
+}
+.services-page .section.rose{background:#E7DED0;color:#514B43}
+.services-page .section.mauve{background:#625D4F;color:#FFF9F4}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{background:#A5AD91;color:#514B43;border:1px solid #70765F45}
+.services-page .service-card .card-doodle,
+.services-page .creative-icon{color:#B98286}
+.services-page .service-card .card-kicker,
+.services-page .creative-card h3{color:#625D4F}
+.services-page .creative-card:after{color:#A5AD9144}
+.services-page .detail-card{border-color:#A5AD9166}
+.services-page .detail-card .eyebrow{color:#70765F}
+.services-page .founding-offer{background:#625D4F}
+.services-page .offer-stamp{background:#A5AD91;color:#514B43;box-shadow:0 5px 0 #D6B1B1}
+.services-page .offer-price{color:#E7DED0}
+.services-page .offer-cta .get-designing-btn{border-color:#D6B1B1}
+.services-page .service-script{color:#E7DED0}
+.services-page .sparkle{color:#E7DED0;text-shadow:0 0 7px #fff8,0 0 18px #D6B1B188}
+.services-page .site-footer{background:#625D4F;color:#E7DED0}
+.services-page .site-footer .footer-mark{color:#FFF9F4}
+.services-page .btn{color:#514B43}
+.services-page .btn:hover{background:#A5AD91;border-color:#A5AD91}
