@@ -173,3 +173,52 @@
 .services-page .site-footer .footer-mark{color:#FFF9F4}
 .services-page .btn{color:#514B43}
 .services-page .btn:hover{background:#A5AD91;border-color:#A5AD91}
+
+
+/* Services palette refinement: bring blush and mauve back into the details */
+.services-page{
+  --mauve-rose:#A8757E;
+}
+.services-page .offer-stamp{
+  background:#E7DED0;
+  color:#625D4F;
+  border:2px solid #D6B1B1;
+  box-shadow:0 5px 0 #A8757E;
+}
+.services-page .offer-stamp br{display:block}
+.services-page .offer-stamp::after{
+  content:'✦';
+  display:block;
+  color:#A8757E;
+  font:1rem/1 'Nunito Sans',sans-serif;
+  margin-top:.25rem;
+}
+.services-page .service-card .card-doodle,
+.services-page .creative-icon{color:#A8757E}
+.services-page .card-kicker,
+.services-page .detail-card .eyebrow{color:#A8757E}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{
+  background:#E7DED0;
+  color:#625D4F;
+  border:1px solid #D6B1B1;
+  box-shadow:0 4px 0 #A8757E22;
+}
+.services-page .creative-card:after{color:#A8757E33}
+.services-page .btn{
+  background:#D6B1B1;
+  border-color:#A8757E;
+  color:#514B43;
+}
+.services-page .btn:hover{background:#A8757E;border-color:#A8757E;color:#FFF9F4}
+.services-page .offer-cta .get-designing-btn{
+  background:#D6B1B1;
+  border-color:#A8757E;
+  color:#514B43;
+}
+.services-page .offer-cta .get-designing-btn:after{color:#FFF9F4}
+.services-page .offer-cta .get-designing-btn:hover{
+  background:#A8757E;
+  border-color:#A8757E;
+  color:#FFF9F4;
+}
