@@ -527,3 +527,9 @@ h1,h2,h3{color:#625D4F}
 .about-page .about-ending .panel-feature h2 + p{
   margin-top:0;
 }
+
+
+/* About closing panel: keep its heading cocoa against the ivory card */
+.about-page .section.mauve .panel-feature h2{
+  color:#625D4F;
+}
