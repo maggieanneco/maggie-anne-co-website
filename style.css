@@ -222,3 +222,38 @@
   border-color:#A8757E;
   color:#FFF9F4;
 }
+
+
+/* Services page: one more intentional blush-pink pop */
+.services-page .service-heading .eyebrow,
+.services-page .service-heading-light .eyebrow{
+  color:#A8757E;
+}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{
+  background:linear-gradient(145deg,#F0DDDA 0%,#E7DED0 100%);
+  border:1px solid #D6B1B1;
+  box-shadow:0 4px 0 #A8757E35;
+}
+.services-page .service-card{
+  border-top:3px solid #D6B1B1;
+}
+.services-page .service-card:nth-child(2){
+  border-top-color:#A8757E;
+}
+.services-page .service-card:nth-child(3){
+  border-top-color:#E7C9C7;
+}
+.services-page .text-link{
+  border-bottom-color:#D6B1B1;
+}
+.services-page .process-spark,
+.services-page .offer-stamp::after{
+  color:#A8757E;
+}
+.services-page .creative-card{
+  border:1px solid #D6B1B155;
+}
+.services-page .creative-card:nth-child(2n){
+  border-color:#A8757E44;
+}
