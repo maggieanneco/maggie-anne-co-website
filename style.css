@@ -492,3 +492,23 @@ h1,h2,h3{color:#625D4F}
   color:#625D4F;
   border-color:#D6B1B1;
 }
+
+
+/* Homepage hero CTA: blush outline and mauve lettering restore the pink accent */
+.home-page .home-hero .btn{
+  background:#FFF9F4;
+  color:#A8757E;
+  border:2px solid #D6B1B1;
+  box-shadow:0 4px 0 #D6B1B133;
+}
+.home-page .home-hero .btn::after{
+  content:' ✦';
+  color:#D6B1B1;
+  font-size:.9em;
+  margin-left:.25rem;
+}
+.home-page .home-hero .btn:hover{
+  background:#E7DED0;
+  color:#A8757E;
+  border-color:#D6B1B1;
+}
