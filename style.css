@@ -361,3 +361,9 @@ h1,h2,h3{color:#625D4F}
 
 /* Homepage hero headline: keep the opening line legible against the cocoa background */
 .home-page .home-hero h1{color:#FFF9F4}
+
+/* Site-wide contrast repair: preserve light hero titles on every page */
+.hero h1{color:#FFF9F4}
+.hero h1 .script-accent{color:#E7DED0}
+/* Plum sections use light headings when the heading sits directly on the dark background */
+.section.plum h3{color:#FFF9F4}
