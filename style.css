@@ -367,3 +367,21 @@ h1,h2,h3{color:#625D4F}
 .hero h1 .script-accent{color:#E7DED0}
 /* Plum sections use light headings when the heading sits directly on the dark background */
 .section.plum h3{color:#FFF9F4}
+
+/* Homepage process section: trade some cocoa weight for a softer mauve-rose moment */
+.home-page .home-process{
+  background:#A8757E;
+  color:#FFF9F4;
+}
+.home-page .home-process .light-copy h2,
+.home-page .home-process .light-copy p{
+  color:#FFF9F4;
+}
+.home-page .home-process .light-copy .eyebrow,
+.home-page .home-process .light-copy .script-accent{
+  color:#F3E5E2;
+}
+.home-page .home-process .light-copy .text-link{
+  color:#FFF9F4;
+  border-bottom-color:#F3E5E2;
+}
