@@ -518,3 +518,12 @@ h1,h2,h3{color:#625D4F}
 .home-page .home-hero h1 .script-accent{
   color:#D6B1B1;
 }
+
+
+/* About page closing panel: bring the first paragraph closer to its heading */
+.about-page .about-ending .panel-feature h2{
+  margin-bottom:.35rem;
+}
+.about-page .about-ending .panel-feature h2 + p{
+  margin-top:0;
+}
