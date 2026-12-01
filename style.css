@@ -479,3 +479,16 @@ h1,h2,h3{color:#625D4F}
   color:#625D4F;
   border-color:#D6B1B1;
 }
+
+
+/* Homepage hero CTA: use ivory on the cocoa-colored hero */
+.home-page .home-hero .btn{
+  background:#FFF9F4;
+  color:#625D4F;
+  border-color:#D6B1B1;
+}
+.home-page .home-hero .btn:hover{
+  background:#E7DED0;
+  color:#625D4F;
+  border-color:#D6B1B1;
+}
