@@ -105,3 +105,13 @@
 .process-card:nth-child(2) .number{background:#E9D9DC}
 .process-card:nth-child(3) .number{background:#E6DCE8}
 .process-card:nth-child(4) .number{background:#F0E2C9}
+
+
+/* Services founding offer: centered, playful checkout call-to-action */
+.offer-cta{text-align:center;position:relative;z-index:1;margin-top:.35rem}
+.offer-cta .offer-footnote{margin:.7rem 0 .15rem}
+.offer-cta .get-designing-btn{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;min-width:210px;padding:1rem 2rem;margin-top:.75rem;background:var(--rose);color:var(--plum);border:1px solid #e6b7bd;box-shadow:0 5px 0 #342a3025,0 10px 22px #342a3020;font-family:'Fraunces',Georgia,serif;font-size:1.15rem;font-weight:600;letter-spacing:.015em;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.offer-cta .get-designing-btn:after{content:'✦';font-family:'Nunito Sans',sans-serif;font-size:.9rem;color:var(--paper);transition:transform .2s ease}
+.offer-cta .get-designing-btn:hover{background:var(--cream);transform:translateY(-3px);box-shadow:0 7px 0 #342a3025,0 13px 25px #342a3025}
+.offer-cta .get-designing-btn:hover:after{transform:rotate(18deg) scale(1.15)}
+@media(prefers-reduced-motion:reduce){.offer-cta .get-designing-btn,.offer-cta .get-designing-btn:after{transition:none}}
