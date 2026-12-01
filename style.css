@@ -463,3 +463,19 @@ h1,h2,h3{color:#625D4F}
 .services-page .offer-stamp::after{
   color:#A5AD91;
 }
+
+/* Launch Celebration CTA: ivory button to balance the mauve panel */
+.services-page .founding-offer .offer-cta .get-designing-btn{
+  background:#FFF9F4;
+  color:#625D4F;
+  border:1px solid #D6B1B1;
+  box-shadow:0 5px 0 #625D4F35,0 10px 22px #625D4F20;
+}
+.services-page .founding-offer .offer-cta .get-designing-btn:after{
+  color:#A8757E;
+}
+.services-page .founding-offer .offer-cta .get-designing-btn:hover{
+  background:#E7DED0;
+  color:#625D4F;
+  border-color:#D6B1B1;
+}
