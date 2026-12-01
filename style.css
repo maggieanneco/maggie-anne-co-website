@@ -257,3 +257,104 @@
 .services-page .creative-card:nth-child(2n){
   border-color:#A8757E44;
 }
+
+
+/* Maggie Anne Co. unified site palette — cocoa, sage, blush, mauve, and oatmeal */
+:root{
+  --plum:#625D4F;
+  --rose:#D6B1B1;
+  --cream:#E7DED0;
+  --mauve:#A8757E;
+  --paper:#FFF9F4;
+  --ink:#514B43;
+  --sage:#A5AD91;
+  --butter:#E8D7B5;
+  --lilac:#DDE2D2;
+}
+.home-page,.services-page{
+  --plum:#625D4F;
+  --rose:#D6B1B1;
+  --cream:#E7DED0;
+  --mauve:#A8757E;
+  --paper:#FFF9F4;
+  --ink:#514B43;
+  --sage:#A5AD91;
+  --butter:#E8D7B5;
+  --lilac:#DDE2D2;
+}
+body{background:var(--paper);color:var(--ink)}
+.site-header{background:var(--paper)}
+.nav a{color:#625D4F}
+.nav a:hover,.nav a[aria-current=page]{color:#A8757E}
+.hero{background:#625D4F;color:#FFF9F4}
+.hero .eyebrow,.hero .hero-script{color:#E7DED0}
+.hero .script-accent{color:#E7DED0}
+.script-accent{color:#A8757E}
+h1,h2,h3{color:#625D4F}
+.section.rose{background:#E7DED0;color:#514B43}
+.section.mauve,.section.plum{background:#625D4F;color:#FFF9F4}
+.section.mauve h2,.section.mauve h3,.section.plum h2{color:#FFF9F4}
+.section.cream{background:#F3EDE5;color:#514B43}
+.site-footer{background:#625D4F;color:#E7DED0}
+.site-footer .footer-mark{color:#FFF9F4}
+.btn{background:#D6B1B1;border-color:#A8757E;color:#514B43}
+.btn:hover{background:#A8757E;border-color:#A8757E;color:#FFF9F4}
+.eyebrow{color:#A8757E}
+.text-link{color:#625D4F;border-bottom-color:#D6B1B1}
+.panel{background:#FFF9F4;color:#514B43}
+.panel h2,.panel h3{color:#625D4F}
+.panel-feature:after{color:#D6B1B1}
+.small-note{color:#665D55}
+.photo-placeholder{border-color:#A8757E66;background:linear-gradient(145deg,#FFF9F4 0%,#E7DED0 52%,#DDE2D2 100%);color:#625D4F}
+.photo-main{background:radial-gradient(ellipse at 50% 28%,#FFF9F4 0 13%,transparent 13.5%),linear-gradient(145deg,#D6B1B1,#FFF9F4 48%,#A5AD91)}
+.photo-sticker{background:#E7DED0;color:#625D4F;border:1px solid #D6B1B1}
+.farm-photo{background:linear-gradient(155deg,#DDE2D2,#FFF9F4 70%)}
+.animal-photo{background:linear-gradient(155deg,#F0DDDA,#FFF9F4 70%)}
+.travel-photo{background:linear-gradient(155deg,#DDE2D2,#FFF9F4 70%)}
+.making-photo{background:linear-gradient(155deg,#E7DED0,#FFF9F4 70%)}
+.photo-index{color:#A8757E99}
+.about-ending-mark{color:#D6B1B1}
+.process-card{border-color:#D6B1B166}
+.process-card .number{background:#F0DDDA;color:#625D4F;border:1px solid #D6B1B1;box-shadow:0 4px 0 #A8757E22}
+.process-card:nth-child(2) .number{background:#E7DED0}
+.process-card:nth-child(3) .number{background:#EAD6D8}
+.process-card:nth-child(4) .number{background:#E8D7B5}
+.process-icon{background:#E7DED0;color:#A8757E;border-color:#D6B1B166}
+.process-card .eyebrow,.step-note{color:#A8757E}
+.step-note{border-top-color:#D6B1B166}
+.communication-ornament{color:#D6B1B1}
+.contact-card{background:#FFF9F4;color:#514B43}
+.contact-card a{color:#625D4F}
+.sparkle{color:#E7DED0;text-shadow:0 0 7px #fff8,0 0 18px #D6B1B188}
+.sparkle-field .sparkle{color:#E7DED0}
+.home-page .showcase-web{background:linear-gradient(150deg,#FFF9F4 0 55%,#E7DED0 55%)}
+.home-page .showcase-design{background:linear-gradient(145deg,#FFF9F4 0 55%,#DDE2D2 55%)}
+.home-page .name-tag-top{background:linear-gradient(120deg,#A8757E,#C18E96);color:#FFF9F4}
+.home-page .name-tag-main{color:#625D4F}
+.home-page .name-tag-main span{color:#A8757E}
+.home-page .name-tag-underline{color:#A8757E}
+.home-page .name-tag-underline span{background:#A8757E}
+.home-page .name-tag-bottom{background:linear-gradient(90deg,#D6B1B1,#E7C9C7)}
+.home-page .showcase-number{color:#A8757E}
+.home-page .showcase-symbol{color:#A8757E}
+.home-page .showcase-note{background:#E7DED0;color:#625D4F}
+.services-page .section.rose{background:#E7DED0;color:#514B43}
+.services-page .section.mauve{background:#625D4F;color:#FFF9F4}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{background:linear-gradient(145deg,#F0DDDA 0%,#E7DED0 100%);color:#625D4F;border:1px solid #D6B1B1;box-shadow:0 4px 0 #A8757E35}
+.services-page .offer-stamp{background:#E7DED0;color:#625D4F;border:2px solid #D6B1B1;box-shadow:0 5px 0 #A8757E}
+.services-page .offer-stamp::after{color:#A8757E}
+.services-page .service-card{border-top:3px solid #D6B1B1}
+.services-page .service-card:nth-child(2){border-top-color:#A8757E}
+.services-page .service-card:nth-child(3){border-top-color:#E7C9C7}
+.services-page .creative-card{border:1px solid #D6B1B155}
+.services-page .creative-card:nth-child(2n){border-color:#A8757E44}
+.services-page .service-card .card-doodle,.services-page .creative-icon{color:#A8757E}
+.services-page .card-kicker,.services-page .detail-card .eyebrow{color:#A8757E}
+.services-page .creative-card h3{color:#625D4F}
+.services-page .creative-card:after{color:#A8757E33}
+.services-page .detail-card{border-color:#D6B1B166}
+.services-page .offer-stamp{background:#E7DED0;color:#625D4F}
+.services-page .offer-price{color:#E7DED0}
+.services-page .offer-cta .get-designing-btn{background:#D6B1B1;border-color:#A8757E;color:#514B43}
+.services-page .offer-cta .get-designing-btn:hover{background:#A8757E;border-color:#A8757E;color:#FFF9F4}
