@@ -533,3 +533,9 @@ h1,h2,h3{color:#625D4F}
 .about-page .section.mauve .panel-feature h2{
   color:#625D4F;
 }
+
+
+/* Process page communication panel: keep its heading cocoa on ivory */
+.section.plum .communication-section .panel-feature h2{
+  color:#625D4F;
+}
