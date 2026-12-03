@@ -606,6 +606,26 @@ h1,h2,h3{color:#625D4F}
 .delivery-spark{font-size:2rem;color:#A8757E}.shop-delivery-note strong{font:500 1.25rem 'Fraunces',serif}.shop-delivery-note p{margin:.25rem 0 0;font-size:.9rem;line-height:1.5}
 .shop-empty-state{text-align:center;padding:2rem 1rem 1rem;max-width:650px;margin:auto}
 .shop-empty-state h2{margin:.25rem 0 .7rem}
+.shop-products{margin:3rem auto 1rem;max-width:980px}
+.shop-product-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.25rem,3vw,2.5rem);align-items:center;background:#FFF9F4;border:1px solid #D6B1B155;border-radius:22px;padding:clamp(1rem,3vw,2rem);box-shadow:0 12px 30px #625D4F12}
+.product-art{position:relative;min-height:340px;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;border:12px solid #F5EBDD;border-radius:12px;background:radial-gradient(circle at 20% 18%,#F4D7C7 0 8%,transparent 8.5%),radial-gradient(circle at 82% 78%,#F4D7C7 0 9%,transparent 9.5%),#E7DED0;color:#625D4F;box-shadow:0 5px 18px #514B4320}
+.groovy-invite:before,.groovy-invite:after{content:"";position:absolute;width:170px;height:170px;border:2px solid #A8757E;border-radius:50%;opacity:.6}
+.groovy-invite:before{top:-95px;left:-65px}.groovy-invite:after{bottom:-95px;right:-65px}
+.invite-top,.invite-bottom{font-size:.72rem;letter-spacing:.22em;font-weight:700;color:#A8757E;text-align:center}
+.invite-number{font:italic 7rem/.85 'Fraunces',serif;color:#A8757E;margin:.5rem 0}
+.invite-title{font:700 clamp(2.4rem,5vw,4rem)/.82 'Fraunces',serif;letter-spacing:.04em;text-align:center;color:#625D4F}
+.invite-bottom{margin-top:1.25rem;color:#625D4F}
+.invite-flower{position:absolute;font-size:2.4rem;color:#A8757E}.flower-one{top:16%;right:12%}.flower-two{bottom:14%;left:12%}
+.shop-product-copy h3{font:500 clamp(1.65rem,3vw,2.2rem)/1.15 'Fraunces',serif;color:#625D4F;margin:.4rem 0 .8rem}
+.shop-product-copy>p:not(.eyebrow){color:#665D55;line-height:1.6}
+.product-purchase-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1.4rem 0 .65rem}
+.product-price{font:600 1.7rem 'Fraunces',serif;color:#625D4F}
+.product-buy-button{white-space:nowrap}
+.product-delivery-copy{font-size:.82rem!important;margin-top:.7rem}
+.shop-custom-cta{text-align:center;margin:3rem auto 1rem;padding:2rem 1rem;background:#E7DED0;border-radius:18px}
+.shop-custom-cta h2{margin:.25rem 0 1rem}
+@media(max-width:680px){.shop-product-card{grid-template-columns:1fr}.product-art{min-height:300px;max-height:420px}.shop-product-copy{padding:.25rem .2rem}.product-purchase-row{align-items:center}}
+
 @media(max-width:760px){.collection-choice-grid,.portfolio-grid{grid-template-columns:1fr;max-width:560px}.choice-art{height:260px}.shop-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-grid{gap:1.25rem}}
 @media(max-width:560px){.shop-category-grid{grid-template-columns:1fr 1fr;gap:.75rem}.shop-category{padding:.65rem}.category-art{height:125px}.shop-category>strong{font-size:1.12rem}.shop-category>span:last-child{font-size:.78rem}.choice-copy{padding:1.15rem}}
 @media(prefers-reduced-motion:reduce){.collection-choice,.shop-category{transition:none}}
