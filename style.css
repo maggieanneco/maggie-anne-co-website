@@ -726,3 +726,31 @@ h1,h2,h3{color:#625D4F}
   letter-spacing:.15em;
   color:#625D4F;
 }
+
+
+/* Collection shop tile: matching Coming Soon treatment */
+.collection-page .shop-coming-art{
+  background:linear-gradient(145deg,#F0DDDA 0%,#E7DED0 52%,#DDE2D2 100%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:.55rem;
+  color:#625D4F;
+  text-align:center;
+}
+.collection-page .shop-coming-art strong{
+  font:italic 500 clamp(2.5rem,5vw,3.8rem)/1.05 'Cormorant Garamond',Georgia,serif;
+  color:#A8757E;
+}
+.collection-page .shop-coming-spark{
+  font-size:2.1rem;
+  line-height:1;
+  color:#A8757E;
+}
+.collection-page .shop-coming-art small{
+  font-size:.62rem;
+  font-weight:800;
+  letter-spacing:.15em;
+  color:#625D4F;
+}
