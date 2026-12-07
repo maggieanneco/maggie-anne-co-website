@@ -670,3 +670,31 @@ h1,h2,h3{color:#625D4F}
   object-fit:contain;
 }
 .contact-illustration{background:transparent!important}
+
+
+/* Portfolio cards: use a simple Coming Soon treatment until approved imagery is ready */
+.portfolio-page .project-coming-soon{
+  background:linear-gradient(145deg,#E7DED0 0%,#F3E7E3 52%,#DDE2D2 100%);
+  color:#625D4F;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:.55rem;
+  text-align:center;
+}
+.portfolio-page .coming-soon-label{
+  font:italic 500 clamp(2.2rem,4.5vw,3.5rem)/1.05 'Cormorant Garamond',Georgia,serif;
+  color:#A8757E;
+}
+.portfolio-page .coming-soon-spark{
+  font-size:2rem;
+  line-height:1;
+  color:#A8757E;
+}
+.portfolio-page .project-coming-soon small{
+  font-size:.62rem;
+  letter-spacing:.16em;
+  font-weight:800;
+  color:#625D4F;
+}
