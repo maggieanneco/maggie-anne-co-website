@@ -971,3 +971,14 @@ h1,h2,h3{color:#625D4F}
   margin:0;
   white-space:nowrap;
 }
+
+
+/* About page photography */
+.photo-placeholder{isolation:isolate}
+.about-photo-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.photo-main .about-photo-image{object-position:center 32%;border-radius:inherit}
+.photo-grid .photo-placeholder:has(.about-photo-image)::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#2f2924a8);z-index:0;pointer-events:none}
+.photo-caption-panel{position:relative;z-index:1;color:#fffdf8;text-shadow:0 1px 8px #0005}
+.photo-caption-panel strong{font-family:'Fraunces',Georgia,serif;font-size:1.35rem;font-weight:500}
+.photo-caption-panel small{display:block;font-size:.85rem;max-width:230px}
+.photo-grid .photo-index{z-index:2;color:#fffdf8;text-shadow:0 1px 6px #0008}
