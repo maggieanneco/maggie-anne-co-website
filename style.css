@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Nunito+Sans:wght@400;500;600;700;800&family=Parisienne&display=swap');
-:root{--plum:#503845;--rose:#BD8D95;--cream:#E3D4CE;--mauve:#856476;--paper:#FFF9F4;--ink:#342A30;--sage:#85816A;--butter:#E8C98C;--lilac:#D9C9D9}
+:root{--plum:#625D4F;--rose:#D6B1B1;--cream:#E7DED0;--mauve:#A8757E;--paper:#FFF9F4;--ink:#514B43;--sage:#A5AD91;--butter:#E8D7B5;--lilac:#DDE2D2}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 'Nunito Sans',Arial,sans-serif}a{color:inherit}img{max-width:100%;height:auto}
 .site-header{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:.7rem clamp(1rem,4vw,4rem);background:var(--paper);position:sticky;top:0;z-index:10;box-shadow:0 2px 18px #342a3010}.brand{display:block;flex:0 1 auto;min-width:0}.brand img{display:block;width:min(205px,34vw);max-height:68px;object-fit:contain;object-position:left center}.nav{display:flex;gap:clamp(.65rem,1.8vw,1.4rem);align-items:center;flex-wrap:wrap}.nav a{text-decoration:none;font-size:.88rem;font-weight:800;color:var(--plum);white-space:nowrap}.nav a:hover,.nav a[aria-current=page]{color:var(--mauve);text-decoration:underline;text-underline-offset:5px}
 .hero{padding:clamp(3.7rem,6vw,5.5rem) clamp(1.3rem,8vw,8rem);background:var(--plum);color:var(--paper);position:relative;overflow:hidden;isolation:isolate}.hero-inner{max-width:1000px;margin:auto;position:relative;z-index:1}.eyebrow{text-transform:none;letter-spacing:.07em;font-size:.82rem;font-weight:800;color:var(--mauve);margin:0 0 .65rem}.hero .eyebrow{color:var(--cream)}h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.025em;color:var(--plum);margin-top:.2rem}h1{font-size:clamp(2.65rem,6.8vw,5.6rem);color:var(--paper);max-width:900px;margin:.35rem 0 1rem}h1 em{color:var(--cream);font-weight:500}h2{font-size:clamp(2rem,4vw,3.25rem);margin:.25rem 0 1rem}h3{font-size:1.45rem;margin:.25rem 0 .55rem}.hero p:not(.eyebrow){max-width:690px;color:var(--paper);font-size:1.08rem}.hero .hero-lede{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.35rem,2.6vw,2rem)!important;line-height:1.3;color:var(--cream)!important;max-width:760px}.hero-aside{color:#F0DCE0!important;font-weight:700}
@@ -105,3 +105,869 @@
 .process-card:nth-child(2) .number{background:#E9D9DC}
 .process-card:nth-child(3) .number{background:#E6DCE8}
 .process-card:nth-child(4) .number{background:#F0E2C9}
+
+
+/* Services founding offer: centered, playful checkout call-to-action */
+.offer-cta{text-align:center;position:relative;z-index:1;margin-top:.35rem}
+.offer-cta .offer-footnote{margin:.7rem 0 .15rem}
+.offer-cta .get-designing-btn{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;min-width:210px;padding:1rem 2rem;margin-top:.75rem;background:var(--rose);color:var(--plum);border:1px solid #e6b7bd;box-shadow:0 5px 0 #342a3025,0 10px 22px #342a3020;font-family:'Fraunces',Georgia,serif;font-size:1.15rem;font-weight:600;letter-spacing:.015em;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.offer-cta .get-designing-btn:after{content:'✦';font-family:'Nunito Sans',sans-serif;font-size:.9rem;color:var(--paper);transition:transform .2s ease}
+.offer-cta .get-designing-btn:hover{background:var(--cream);transform:translateY(-3px);box-shadow:0 7px 0 #342a3025,0 13px 25px #342a3025}
+.offer-cta .get-designing-btn:hover:after{transform:rotate(18deg) scale(1.15)}
+@media(prefers-reduced-motion:reduce){.offer-cta .get-designing-btn,.offer-cta .get-designing-btn:after{transition:none}}
+
+
+/* Homepage palette preview: soft olive sage, dusty blush, and warm earthy neutrals */
+.home-page{
+  --plum:#59634F;
+  --rose:#D6B1B1;
+  --cream:#E7DED0;
+  --mauve:#68745B;
+  --paper:#FFF9F4;
+  --ink:#514B43;
+  --sage:#A5AD91;
+  --butter:#E8D7B5;
+  --lilac:#DDE2D2;
+}
+.home-page .showcase-web{background:linear-gradient(150deg,#FFF9F4 0 55%,#E7DED0 55%)}
+.home-page .showcase-design{background:linear-gradient(145deg,#FFF9F4 0 55%,#DDE2D2 55%)}
+.home-page .name-tag-top{background:linear-gradient(120deg,#68745B,#879276)}
+.home-page .name-tag-main{color:#514B43}
+.home-page .name-tag-main span{color:#B98286}
+.home-page .name-tag-underline{color:#B98286}
+.home-page .name-tag-underline span{background:#B98286}
+.home-page .name-tag-bottom{background:linear-gradient(90deg,#D6B1B1,#E5C9C5)}
+.home-page .sparkle{text-shadow:0 0 7px #fff8,0 0 18px #D6B1B188}
+
+
+/* Services page palette test: smoky olive-brown, restrained sage, dusty blush */
+.services-page{
+  --plum:#625D4F;
+  --rose:#D6B1B1;
+  --cream:#E7DED0;
+  --mauve:#70765F;
+  --paper:#FFF9F4;
+  --ink:#514B43;
+  --sage:#A5AD91;
+  --butter:#E8D7B5;
+  --lilac:#DDE2D2;
+}
+.services-page .section.rose{background:#E7DED0;color:#514B43}
+.services-page .section.mauve{background:#625D4F;color:#FFF9F4}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{background:#A5AD91;color:#514B43;border:1px solid #70765F45}
+.services-page .service-card .card-doodle,
+.services-page .creative-icon{color:#B98286}
+.services-page .service-card .card-kicker,
+.services-page .creative-card h3{color:#625D4F}
+.services-page .creative-card:after{color:#A5AD9144}
+.services-page .detail-card{border-color:#A5AD9166}
+.services-page .detail-card .eyebrow{color:#70765F}
+.services-page .founding-offer{background:#625D4F}
+.services-page .offer-stamp{background:#A5AD91;color:#514B43;box-shadow:0 5px 0 #D6B1B1}
+.services-page .offer-price{color:#E7DED0}
+.services-page .offer-cta .get-designing-btn{border-color:#D6B1B1}
+.services-page .service-script{color:#E7DED0}
+.services-page .sparkle{color:#E7DED0;text-shadow:0 0 7px #fff8,0 0 18px #D6B1B188}
+.services-page .site-footer{background:#625D4F;color:#E7DED0}
+.services-page .site-footer .footer-mark{color:#FFF9F4}
+.services-page .btn{color:#514B43}
+.services-page .btn:hover{background:#A5AD91;border-color:#A5AD91}
+
+
+/* Services palette refinement: bring blush and mauve back into the details */
+.services-page{
+  --mauve-rose:#A8757E;
+}
+.services-page .offer-stamp{
+  background:#E7DED0;
+  color:#625D4F;
+  border:2px solid #D6B1B1;
+  box-shadow:0 5px 0 #A8757E;
+}
+.services-page .offer-stamp br{display:block}
+.services-page .offer-stamp::after{
+  content:'✦';
+  display:block;
+  color:#A8757E;
+  font:1rem/1 'Nunito Sans',sans-serif;
+  margin-top:.25rem;
+}
+.services-page .service-card .card-doodle,
+.services-page .creative-icon{color:#A8757E}
+.services-page .card-kicker,
+.services-page .detail-card .eyebrow{color:#A8757E}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{
+  background:#E7DED0;
+  color:#625D4F;
+  border:1px solid #D6B1B1;
+  box-shadow:0 4px 0 #A8757E22;
+}
+.services-page .creative-card:after{color:#A8757E33}
+.services-page .btn{
+  background:#D6B1B1;
+  border-color:#A8757E;
+  color:#514B43;
+}
+.services-page .btn:hover{background:#A8757E;border-color:#A8757E;color:#FFF9F4}
+.services-page .offer-cta .get-designing-btn{
+  background:#D6B1B1;
+  border-color:#A8757E;
+  color:#514B43;
+}
+.services-page .offer-cta .get-designing-btn:after{color:#FFF9F4}
+.services-page .offer-cta .get-designing-btn:hover{
+  background:#A8757E;
+  border-color:#A8757E;
+  color:#FFF9F4;
+}
+
+
+/* Services page: one more intentional blush-pink pop */
+.services-page .service-heading .eyebrow,
+.services-page .service-heading-light .eyebrow{
+  color:#A8757E;
+}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{
+  background:linear-gradient(145deg,#F0DDDA 0%,#E7DED0 100%);
+  border:1px solid #D6B1B1;
+  box-shadow:0 4px 0 #A8757E35;
+}
+.services-page .service-card{
+  border-top:3px solid #D6B1B1;
+}
+.services-page .service-card:nth-child(2){
+  border-top-color:#A8757E;
+}
+.services-page .service-card:nth-child(3){
+  border-top-color:#E7C9C7;
+}
+.services-page .text-link{
+  border-bottom-color:#D6B1B1;
+}
+.services-page .process-spark,
+.services-page .offer-stamp::after{
+  color:#A8757E;
+}
+.services-page .creative-card{
+  border:1px solid #D6B1B155;
+}
+.services-page .creative-card:nth-child(2n){
+  border-color:#A8757E44;
+}
+
+
+/* Maggie Anne Co. unified site palette — cocoa, sage, blush, mauve, and oatmeal */
+:root{
+  --plum:#625D4F;
+  --rose:#D6B1B1;
+  --cream:#E7DED0;
+  --mauve:#A8757E;
+  --paper:#FFF9F4;
+  --ink:#514B43;
+  --sage:#A5AD91;
+  --butter:#E8D7B5;
+  --lilac:#DDE2D2;
+}
+.home-page,.services-page{
+  --plum:#625D4F;
+  --rose:#D6B1B1;
+  --cream:#E7DED0;
+  --mauve:#A8757E;
+  --paper:#FFF9F4;
+  --ink:#514B43;
+  --sage:#A5AD91;
+  --butter:#E8D7B5;
+  --lilac:#DDE2D2;
+}
+body{background:var(--paper);color:var(--ink)}
+.site-header{background:var(--paper)}
+.nav a{color:#625D4F}
+.nav a:hover,.nav a[aria-current=page]{color:#A8757E}
+.hero{background:#625D4F;color:#FFF9F4}
+.hero .eyebrow,.hero .hero-script{color:#E7DED0}
+.hero .script-accent{color:#E7DED0}
+.script-accent{color:#A8757E}
+h1,h2,h3{color:#625D4F}
+.section.rose{background:#E7DED0;color:#514B43}
+.section.mauve,.section.plum{background:#625D4F;color:#FFF9F4}
+.section.mauve h2,.section.mauve h3,.section.plum h2{color:#FFF9F4}
+.section.cream{background:#F3EDE5;color:#514B43}
+.site-footer{background:#625D4F;color:#E7DED0}
+.site-footer .footer-mark{color:#FFF9F4}
+.btn{background:#D6B1B1;border-color:#A8757E;color:#514B43}
+.btn:hover{background:#A8757E;border-color:#A8757E;color:#FFF9F4}
+.eyebrow{color:#A8757E}
+.text-link{color:#625D4F;border-bottom-color:#D6B1B1}
+.panel{background:#FFF9F4;color:#514B43}
+.panel h2,.panel h3{color:#625D4F}
+.panel-feature:after{color:#D6B1B1}
+.small-note{color:#665D55}
+.photo-placeholder{border-color:#A8757E66;background:linear-gradient(145deg,#FFF9F4 0%,#E7DED0 52%,#DDE2D2 100%);color:#625D4F}
+.photo-main{background:radial-gradient(ellipse at 50% 28%,#FFF9F4 0 13%,transparent 13.5%),linear-gradient(145deg,#D6B1B1,#FFF9F4 48%,#A5AD91)}
+.photo-sticker{background:#E7DED0;color:#625D4F;border:1px solid #D6B1B1}
+.farm-photo{background:linear-gradient(155deg,#DDE2D2,#FFF9F4 70%)}
+.animal-photo{background:linear-gradient(155deg,#F0DDDA,#FFF9F4 70%)}
+.travel-photo{background:linear-gradient(155deg,#DDE2D2,#FFF9F4 70%)}
+.making-photo{background:linear-gradient(155deg,#E7DED0,#FFF9F4 70%)}
+.photo-index{color:#A8757E99}
+.about-ending-mark{color:#D6B1B1}
+.process-card{border-color:#D6B1B166}
+.process-card .number{background:#F0DDDA;color:#625D4F;border:1px solid #D6B1B1;box-shadow:0 4px 0 #A8757E22}
+.process-card:nth-child(2) .number{background:#E7DED0}
+.process-card:nth-child(3) .number{background:#EAD6D8}
+.process-card:nth-child(4) .number{background:#E8D7B5}
+.process-icon{background:#E7DED0;color:#A8757E;border-color:#D6B1B166}
+.process-card .eyebrow,.step-note{color:#A8757E}
+.step-note{border-top-color:#D6B1B166}
+.communication-ornament{color:#D6B1B1}
+.contact-card{background:#FFF9F4;color:#514B43}
+.contact-card a{color:#625D4F}
+.sparkle{color:#E7DED0;text-shadow:0 0 7px #fff8,0 0 18px #D6B1B188}
+.sparkle-field .sparkle{color:#E7DED0}
+.home-page .showcase-web{background:linear-gradient(150deg,#FFF9F4 0 55%,#E7DED0 55%)}
+.home-page .showcase-design{background:linear-gradient(145deg,#FFF9F4 0 55%,#DDE2D2 55%)}
+.home-page .name-tag-top{background:linear-gradient(120deg,#A8757E,#C18E96);color:#FFF9F4}
+.home-page .name-tag-main{color:#625D4F}
+.home-page .name-tag-main span{color:#A8757E}
+.home-page .name-tag-underline{color:#A8757E}
+.home-page .name-tag-underline span{background:#A8757E}
+.home-page .name-tag-bottom{background:linear-gradient(90deg,#D6B1B1,#E7C9C7)}
+.home-page .showcase-number{color:#A8757E}
+.home-page .showcase-symbol{color:#A8757E}
+.home-page .showcase-note{background:#E7DED0;color:#625D4F}
+.services-page .section.rose{background:#E7DED0;color:#514B43}
+.services-page .section.mauve{background:#625D4F;color:#FFF9F4}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{background:linear-gradient(145deg,#F0DDDA 0%,#E7DED0 100%);color:#625D4F;border:1px solid #D6B1B1;box-shadow:0 4px 0 #A8757E35}
+.services-page .offer-stamp{background:#E7DED0;color:#625D4F;border:2px solid #D6B1B1;box-shadow:0 5px 0 #A8757E}
+.services-page .offer-stamp::after{color:#A8757E}
+.services-page .service-card{border-top:3px solid #D6B1B1}
+.services-page .service-card:nth-child(2){border-top-color:#A8757E}
+.services-page .service-card:nth-child(3){border-top-color:#E7C9C7}
+.services-page .creative-card{border:1px solid #D6B1B155}
+.services-page .creative-card:nth-child(2n){border-color:#A8757E44}
+.services-page .service-card .card-doodle,.services-page .creative-icon{color:#A8757E}
+.services-page .card-kicker,.services-page .detail-card .eyebrow{color:#A8757E}
+.services-page .creative-card h3{color:#625D4F}
+.services-page .creative-card:after{color:#A8757E33}
+.services-page .detail-card{border-color:#D6B1B166}
+.services-page .offer-stamp{background:#E7DED0;color:#625D4F}
+.services-page .offer-price{color:#E7DED0}
+.services-page .offer-cta .get-designing-btn{background:#D6B1B1;border-color:#A8757E;color:#514B43}
+.services-page .offer-cta .get-designing-btn:hover{background:#A8757E;border-color:#A8757E;color:#FFF9F4}
+
+/* Homepage hero headline: keep the opening line legible against the cocoa background */
+.home-page .home-hero h1{color:#FFF9F4}
+
+/* Site-wide contrast repair: preserve light hero titles on every page */
+.hero h1{color:#FFF9F4}
+.hero h1 .script-accent{color:#E7DED0}
+/* Plum sections use light headings when the heading sits directly on the dark background */
+.section.plum h3{color:#FFF9F4}
+
+/* Homepage process section: trade some cocoa weight for a softer mauve-rose moment */
+.home-page .home-process{
+  background:#A8757E;
+  color:#FFF9F4;
+}
+.home-page .home-process .light-copy h2,
+.home-page .home-process .light-copy p{
+  color:#FFF9F4;
+}
+.home-page .home-process .light-copy .eyebrow,
+.home-page .home-process .light-copy .script-accent{
+  color:#F3E5E2;
+}
+.home-page .home-process .light-copy .text-link{
+  color:#FFF9F4;
+  border-bottom-color:#F3E5E2;
+}
+
+/* Services page: echo the homepage mauve-rose process section */
+.services-page .section.mauve{
+  background:#A8757E;
+  color:#FFF9F4;
+}
+.services-page .section.mauve h2,
+.services-page .section.mauve h3{
+  color:#FFF9F4;
+}
+.services-page .service-heading-light .eyebrow,
+.services-page .service-heading-light .service-script{
+  color:#F3E5E2;
+}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{
+  background:linear-gradient(145deg,#EAD6D8 0%,#D6B1B1 100%);
+  color:#625D4F;
+  border:1px solid #A8757E;
+  box-shadow:0 4px 0 #A8757E35;
+}
+.services-page .service-card .card-kicker,
+.services-page .service-card .card-doodle{
+  color:#A8757E;
+}
+
+/* Services palette adjustment: keep Creative Design cocoa and feature mauve in Launch Celebration */
+.services-page .section.mauve{
+  background:#625D4F;
+  color:#FFF9F4;
+}
+.services-page .section.mauve h2,
+.services-page .section.mauve h3{
+  color:#FFF9F4;
+}
+.services-page .service-heading-light .eyebrow,
+.services-page .service-heading-light .service-script{
+  color:#E7DED0;
+}
+.services-page .service-heading .section-number,
+.services-page .service-heading-light .section-number{
+  background:linear-gradient(145deg,#F0DDDA 0%,#E7DED0 100%);
+  color:#625D4F;
+  border:1px solid #D6B1B1;
+  box-shadow:0 4px 0 #A8757E35;
+}
+.services-page .offer-stamp{
+  background:#A8757E;
+  color:#FFF9F4;
+  border:2px solid #D6B1B1;
+  box-shadow:0 5px 0 #514B43;
+}
+.services-page .offer-stamp::after{
+  color:#F3E5E2;
+}
+
+/* Launch Celebration: mauve feature panel with an ivory, sage-and-cocoa badge */
+.services-page .founding-offer{
+  background:#A8757E;
+  color:#FFF9F4;
+}
+.services-page .founding-offer h2{
+  color:#FFF9F4;
+}
+.services-page .founding-offer .eyebrow,
+.services-page .founding-offer .offer-price,
+.services-page .founding-offer .offer-footnote{
+  color:#F3E5E2;
+}
+.services-page .offer-stamp{
+  background:#FFF9F4;
+  color:#625D4F;
+  border:2px solid #A5AD91;
+  box-shadow:0 5px 0 #625D4F;
+}
+.services-page .offer-stamp::after{
+  color:#A5AD91;
+}
+
+/* Launch Celebration CTA: ivory button to balance the mauve panel */
+.services-page .founding-offer .offer-cta .get-designing-btn{
+  background:#FFF9F4;
+  color:#625D4F;
+  border:1px solid #D6B1B1;
+  box-shadow:0 5px 0 #625D4F35,0 10px 22px #625D4F20;
+}
+.services-page .founding-offer .offer-cta .get-designing-btn:after{
+  color:#A8757E;
+}
+.services-page .founding-offer .offer-cta .get-designing-btn:hover{
+  background:#E7DED0;
+  color:#625D4F;
+  border-color:#D6B1B1;
+}
+
+
+/* Homepage hero CTA: use ivory on the cocoa-colored hero */
+.home-page .home-hero .btn{
+  background:#FFF9F4;
+  color:#625D4F;
+  border-color:#D6B1B1;
+}
+.home-page .home-hero .btn:hover{
+  background:#E7DED0;
+  color:#625D4F;
+  border-color:#D6B1B1;
+}
+
+
+/* Homepage hero CTA: blush outline and mauve lettering restore the pink accent */
+.home-page .home-hero .btn{
+  background:#FFF9F4;
+  color:#A8757E;
+  border:2px solid #D6B1B1;
+  box-shadow:0 4px 0 #D6B1B133;
+}
+.home-page .home-hero .btn::after{
+  content:' ✦';
+  color:#D6B1B1;
+  font-size:.9em;
+  margin-left:.25rem;
+}
+.home-page .home-hero .btn:hover{
+  background:#E7DED0;
+  color:#A8757E;
+  border-color:#D6B1B1;
+}
+
+
+/* Homepage hero headline: blush script accent for “feels like you” */
+.home-page .home-hero h1 .script-accent{
+  color:#D6B1B1;
+}
+
+
+/* About page closing panel: bring the first paragraph closer to its heading */
+.about-page .about-ending .panel-feature h2{
+  margin-bottom:.35rem;
+}
+.about-page .about-ending .panel-feature h2 + p{
+  margin-top:0;
+}
+
+
+/* About closing panel: keep its heading cocoa against the ivory card */
+.about-page .section.mauve .panel-feature h2{
+  color:#625D4F;
+}
+
+
+/* Process page communication panel: keep its heading cocoa on ivory */
+.section.plum .communication-section .panel-feature h2{
+  color:#625D4F;
+}
+
+
+/* The Collection: illustrated destinations and supporting portfolio/shop pages */
+.collection-page,.portfolio-page,.shop-page{--plum:#625D4F;--rose:#D6B1B1;--cream:#E7DED0;--mauve:#A8757E;--paper:#FFF9F4;--ink:#514B43;--sage:#A5AD91}
+.collection-hero,.portfolio-hero,.shop-hero{padding-top:clamp(3.2rem,5vw,4.5rem);padding-bottom:clamp(3.2rem,5vw,4.5rem)}
+.collection-hero .hero-inner,.portfolio-hero .hero-inner,.shop-hero .hero-inner{max-width:900px}
+.collection-hero h1,.portfolio-hero h1,.shop-hero h1{max-width:850px}
+.collection-hero .hero-script,.shop-hero .hero-script{margin-top:.8rem}
+.collection-destinations{background:#F3EDE5}
+.collection-page .section-heading{margin-bottom:2.4rem}
+.collection-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,2rem);max-width:1000px;margin:auto}
+.collection-choice{display:flex;flex-direction:column;overflow:hidden;border-radius:28px;background:#FFF9F4;color:#625D4F;text-decoration:none;box-shadow:0 15px 38px #625D4F18;border:1px solid #D6B1B155;transition:transform .25s,box-shadow .25s}
+.collection-choice:hover{transform:translateY(-7px);box-shadow:0 22px 44px #625D4F28}
+.choice-art{height:clamp(230px,29vw,340px);position:relative;display:block;overflow:hidden}
+.scrapbook-art{background:#DDE2D2}
+.scrap-paper{position:absolute;display:grid;place-content:center;text-align:center;box-shadow:0 9px 18px #514B4325;border:7px solid #FFF9F4;color:#625D4F}
+.paper-one{width:43%;height:68%;left:12%;top:13%;background:#E7DED0;transform:rotate(-8deg);font:4rem 'Fraunces',serif;color:#A8757E}
+.paper-one small{font:italic 1.2rem 'Cormorant Garamond',serif}
+.paper-two{width:39%;height:63%;right:12%;top:19%;background:#FFF9F4;transform:rotate(8deg);font:6rem 'Parisienne',cursive;color:#A8757E}
+.paper-three{width:25%;height:33%;right:18%;bottom:9%;background:#D6B1B1;transform:rotate(-7deg);font-size:3rem;color:#FFF9F4}
+.scrap-tape{position:absolute;left:18%;top:12%;width:75px;height:22px;background:#E8D7B5bb;transform:rotate(-22deg)}
+.scrap-caption{position:absolute;left:50%;bottom:11%;transform:translateX(-50%) rotate(-4deg);background:#FFF9F4;padding:.45rem 1rem;border-radius:5px;font:1.45rem 'Parisienne',cursive;color:#A8757E;white-space:nowrap;box-shadow:0 4px 12px #514B4315}
+.boutique-art{background:#F0DDDA;display:flex;align-items:flex-end;justify-content:center}
+.shop-sun{position:absolute;top:8%;right:14%;font-size:2.5rem;color:#A8757E}
+.shop-awning{position:absolute;top:27%;left:13%;right:13%;height:22%;display:flex;overflow:hidden;border:5px solid #FFF9F4;border-bottom:0;border-radius:15px 15px 0 0;background:#D6B1B1}
+.shop-awning i{flex:1;background:#FFF9F4;clip-path:polygon(0 0,100% 0,100% 75%,50% 100%,0 75%)}
+.shop-awning i:nth-child(even){background:#A8757E}
+.shop-sign{position:absolute;top:17%;left:28%;right:28%;background:#FFF9F4;border:2px solid #D6B1B1;border-radius:8px;text-align:center;padding:.25rem;font:1.15rem 'Parisienne',cursive;color:#625D4F;z-index:1}
+.shop-window{position:absolute;left:18%;bottom:0;width:43%;height:48%;background:#FFF9F4;border:9px solid #A8757E;border-bottom:0;border-radius:10px 10px 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#A8757E}
+.shop-window>span{font-size:3.3rem;line-height:1}.shop-window small{text-align:center;font:1.15rem/1.1 'Cormorant Garamond',serif;color:#625D4F}
+.shop-door{position:absolute;right:18%;bottom:0;width:22%;height:38%;background:#E7DED0;border:7px solid #A8757E;border-bottom:0;border-radius:9px 9px 0 0}
+.shop-planter{position:absolute;right:9%;bottom:3%;font-size:2.4rem;color:#68745B}
+.choice-copy{padding:1.4rem clamp(1.2rem,2.5vw,2rem) 1.7rem;display:flex;flex-direction:column;align-items:flex-start;gap:.45rem}
+.choice-kicker,.project-meta .eyebrow{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#A8757E}
+.choice-copy strong{font:500 clamp(2rem,3.2vw,2.8rem)/1.05 'Fraunces',Georgia,serif;color:#625D4F}
+.choice-copy>span:not(.choice-kicker){font-size:.95rem;line-height:1.5;max-width:34rem}
+.choice-copy>b{margin-top:.6rem;color:#A8757E;border-bottom:1px solid #D6B1B1;padding-bottom:.2rem}
+.collection-note{background:#E7DED0}
+.collection-note .section-inner{max-width:760px}
+.portfolio-hero .portfolio-back,.shop-hero .shop-back{color:#FFF9F4;border-color:#D6B1B1;margin-top:1rem}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+.portfolio-project{background:#FFF9F4;border-radius:22px;overflow:hidden;box-shadow:0 12px 30px #625D4F14}
+.project-art{height:clamp(220px,28vw,320px);position:relative;display:grid;place-items:center;overflow:hidden}
+.project-stamp{position:absolute;left:1rem;top:1rem;font-size:.65rem;letter-spacing:.12em;font-weight:800;color:#625D4F;background:#FFF9F4dd;padding:.4rem .6rem;border-radius:3px}
+.project-steve{background:linear-gradient(135deg,#292c2d,#59666a 55%,#1e2224)}
+.project-window{width:72%;min-height:65%;background:#f0f0e9;color:#25292a;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 40px #0005;transform:rotate(-2deg);padding:1rem}
+.project-window b{font:700 .75rem 'Nunito Sans';letter-spacing:.25em}.project-window strong{font:500 clamp(1.8rem,4vw,3.2rem) 'Fraunces';letter-spacing:.05em}.project-window small{font-size:.72rem;letter-spacing:.08em}.project-window i{font-style:normal;color:#B68B49;font-size:2rem}
+.project-wits{background:linear-gradient(135deg,#17191b,#45484a 58%,#9c875c)}
+.wits-mark{font:600 clamp(3rem,7vw,5.5rem)/.9 'Fraunces',serif;color:#E7DED0;letter-spacing:.08em;text-align:center}.wits-mark small{display:block;font:700 .65rem 'Nunito Sans';letter-spacing:.16em;margin-top:.6rem;color:#D6B1B1}
+.wits-line{position:absolute;width:60%;height:2px;background:#C8A96C;top:68%}.wits-caption{position:absolute;bottom:13%;font:italic 1.2rem 'Cormorant Garamond',serif;color:#FFF9F4}
+.project-creative{background:linear-gradient(135deg,#D6B1B1,#F0DDDA 50%,#DDE2D2)}
+.creative-poster{width:53%;height:76%;background:#FFF9F4;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 15px 30px #625D4F25;transform:rotate(4deg);color:#625D4F}
+.creative-poster small{font-size:.58rem;letter-spacing:.16em}.creative-poster strong{font:500 clamp(2rem,5vw,4rem) 'Fraunces';color:#A8757E}.creative-poster i{font-style:normal;font-size:2rem;color:#A5AD91}
+.project-meta{padding:1.25rem 1.4rem 1.5rem}.project-meta h3{margin:.15rem 0 .4rem}.project-meta p{margin:.2rem 0 0;font-size:.92rem}
+.portfolio-disclaimer{font-size:.8rem;color:#766e64;text-align:center;margin:2rem auto 0;max-width:760px}
+.portfolio-cta{margin:4rem auto 1rem}
+.shop-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.shop-category{display:flex;flex-direction:column;gap:.45rem;padding:1rem;background:#FFF9F4;border:1px solid #D6B1B155;border-radius:18px;color:#625D4F;text-decoration:none;box-shadow:0 8px 22px #625D4F0d;transition:transform .2s}
+.shop-category:hover{transform:translateY(-5px)}
+.shop-category>strong{font:500 1.35rem 'Fraunces',serif}.shop-category>span:last-child{font-size:.84rem;line-height:1.45;color:#665D55}
+.category-art{height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;border-radius:12px;overflow:hidden;color:#625D4F}
+.category-art b{font:500 clamp(1.6rem,3vw,2.5rem) 'Fraunces';z-index:1}.category-art i{font-style:normal;font-size:2rem;line-height:1;color:#A8757E}.category-art small{font-size:.55rem;letter-spacing:.13em;z-index:1}
+.birthday-art{background:#F0DDDA}.bridal-art{background:#E7DED0}.baby-art{background:#DDE2D2}.wedding-art{background:#F4E9DF}.holiday-art{background:#D9DDD0}.custom-art{background:#E9D8DE}
+.shop-delivery-note{display:flex;gap:1rem;align-items:flex-start;margin:2.4rem auto;background:#E7DED0;border-radius:18px;padding:1.25rem 1.5rem;max-width:850px;color:#625D4F}
+.delivery-spark{font-size:2rem;color:#A8757E}.shop-delivery-note strong{font:500 1.25rem 'Fraunces',serif}.shop-delivery-note p{margin:.25rem 0 0;font-size:.9rem;line-height:1.5}
+.shop-empty-state{text-align:center;padding:2rem 1rem 1rem;max-width:650px;margin:auto}
+.shop-empty-state h2{margin:.25rem 0 .7rem}
+.shop-products{margin:3rem auto 1rem;max-width:980px}
+.shop-product-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.25rem,3vw,2.5rem);align-items:center;background:#FFF9F4;border:1px solid #D6B1B155;border-radius:22px;padding:clamp(1rem,3vw,2rem);box-shadow:0 12px 30px #625D4F12}
+.product-art{position:relative;min-height:340px;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;border:12px solid #F5EBDD;border-radius:12px;background:radial-gradient(circle at 20% 18%,#F4D7C7 0 8%,transparent 8.5%),radial-gradient(circle at 82% 78%,#F4D7C7 0 9%,transparent 9.5%),#E7DED0;color:#625D4F;box-shadow:0 5px 18px #514B4320}.product-image{display:block;width:100%;height:auto;min-height:0;max-height:560px;aspect-ratio:auto;object-fit:contain;padding:0;background:#FFF9F4;border:8px solid #F5EBDD}
+.groovy-invite:before,.groovy-invite:after{content:"";position:absolute;width:170px;height:170px;border:2px solid #A8757E;border-radius:50%;opacity:.6}
+.groovy-invite:before{top:-95px;left:-65px}.groovy-invite:after{bottom:-95px;right:-65px}
+.invite-top,.invite-bottom{font-size:.72rem;letter-spacing:.22em;font-weight:700;color:#A8757E;text-align:center}
+.invite-number{font:italic 7rem/.85 'Fraunces',serif;color:#A8757E;margin:.5rem 0}
+.invite-title{font:700 clamp(2.4rem,5vw,4rem)/.82 'Fraunces',serif;letter-spacing:.04em;text-align:center;color:#625D4F}
+.invite-bottom{margin-top:1.25rem;color:#625D4F}
+.invite-flower{position:absolute;font-size:2.4rem;color:#A8757E}.flower-one{top:16%;right:12%}.flower-two{bottom:14%;left:12%}
+.shop-product-copy h3{font:500 clamp(1.65rem,3vw,2.2rem)/1.15 'Fraunces',serif;color:#625D4F;margin:.4rem 0 .8rem}
+.shop-product-copy>p:not(.eyebrow){color:#665D55;line-height:1.6}
+.product-purchase-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1.4rem 0 .65rem}
+.product-price{font:600 1.7rem 'Fraunces',serif;color:#625D4F}
+.product-buy-button{white-space:nowrap}
+.product-delivery-copy{font-size:.82rem!important;margin-top:.7rem}
+.shop-custom-cta{text-align:center;margin:3rem auto 1rem;padding:2rem 1rem;background:#E7DED0;border-radius:18px}
+.shop-custom-cta h2{margin:.25rem 0 1rem}
+@media(max-width:680px){.shop-product-card{grid-template-columns:1fr}.product-art{min-height:300px;max-height:420px}.shop-product-copy{padding:.25rem .2rem}.product-purchase-row{align-items:center}}
+
+@media(max-width:760px){.collection-choice-grid,.portfolio-grid{grid-template-columns:1fr;max-width:560px}.choice-art{height:260px}.shop-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-grid{gap:1.25rem}}
+@media(max-width:560px){.shop-category-grid{grid-template-columns:1fr 1fr;gap:.75rem}.shop-category{padding:.65rem}.category-art{height:125px}.shop-category>strong{font-size:1.12rem}.shop-category>span:last-child{font-size:.78rem}.choice-copy{padding:1.15rem}}
+@media(prefers-reduced-motion:reduce){.collection-choice,.shop-category{transition:none}}
+
+
+/* Custom illustrated category artwork supplied for the Maggie Anne Co. collection */
+.about-page .about-intro-art{display:block;width:100%;max-width:540px;height:auto;object-fit:contain;border-radius:18px;filter:drop-shadow(0 12px 22px #625D4F18)}
+.shop-page .category-image{display:block;width:100%;height:150px;object-fit:contain;padding:.35rem;background:#FFF9F4;border-radius:12px}
+@media(max-width:560px){.shop-page .category-image{height:125px;padding:.2rem}}
+
+.home-maggie-art img{display:block;width:min(100%,540px);height:auto;object-fit:contain;filter:drop-shadow(0 12px 22px #625D4F18)}
+
+/* Hand-drawn icon family */
+.card-doodle-image,.creative-icon-image,.process-icon-image{display:block;width:100%;height:100%;max-width:68px;max-height:68px;object-fit:contain;border:0;background:transparent;border-radius:0;padding:0}
+.card-doodle,.creative-icon,.process-icon{display:grid;place-items:center}
+.home-icon-art{display:block;width:64px;height:64px;object-fit:contain}
+.home-page .showcase-symbol{display:grid;place-items:center}
+.process-preview .home-icon-art{width:54px;height:54px}
+.about-icon-art{display:block;width:58px;height:58px;object-fit:contain}
+.placeholder-icon{display:grid;place-items:center}
+.contact-illustration{display:flex;justify-content:center;margin:0 auto 1rem}
+.contact-icon-art{display:block;width:88px;height:88px;object-fit:contain}
+.collection-icon-art{display:block;width:100%;height:100%;max-width:84px;max-height:84px;object-fit:contain}
+.paper-one .collection-icon-art{width:62px;height:62px}
+.shop-sun .collection-icon-art,.shop-planter .collection-icon-art{width:44px;height:44px}
+
+
+/* Icon artwork: blend the JPG paper-white into each existing section/card color */
+.card-doodle-image,.creative-icon-image,.process-icon-image,
+.home-icon-art,.about-icon-art,.contact-icon-art,.collection-icon-art{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  padding:0!important;
+  box-shadow:none!important;
+  mix-blend-mode:multiply;
+}
+.card-doodle-image,.creative-icon-image,.process-icon-image{
+  object-fit:contain;
+}
+.home-icon-art,.about-icon-art,.contact-icon-art,.collection-icon-art{
+  object-fit:contain;
+}
+.contact-illustration{background:transparent!important}
+
+
+/* Portfolio cards: use a simple Coming Soon treatment until approved imagery is ready */
+.portfolio-page .project-coming-soon{
+  background:linear-gradient(145deg,#E7DED0 0%,#F3E7E3 52%,#DDE2D2 100%);
+  color:#625D4F;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:.55rem;
+  text-align:center;
+}
+.portfolio-page .coming-soon-label{
+  font:italic 500 clamp(2.2rem,4.5vw,3.5rem)/1.05 'Cormorant Garamond',Georgia,serif;
+  color:#A8757E;
+}
+.portfolio-page .coming-soon-spark{
+  font-size:2rem;
+  line-height:1;
+  color:#A8757E;
+}
+.portfolio-page .project-coming-soon small{
+  font-size:.62rem;
+  letter-spacing:.16em;
+  font-weight:800;
+  color:#625D4F;
+}
+
+
+/* Collection portfolio tile: Coming Soon treatment in place of the scrapbook artwork */
+.collection-page .portfolio-coming-art{
+  background:linear-gradient(145deg,#DDE2D2 0%,#E7DED0 54%,#F0DDDA 100%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:.55rem;
+  color:#625D4F;
+  text-align:center;
+}
+.collection-page .portfolio-coming-art strong{
+  font:italic 500 clamp(2.5rem,5vw,3.8rem)/1.05 'Cormorant Garamond',Georgia,serif;
+  color:#A8757E;
+}
+.collection-page .portfolio-coming-spark{
+  font-size:2.1rem;
+  line-height:1;
+  color:#A8757E;
+}
+.collection-page .portfolio-coming-art small{
+  font-size:.62rem;
+  font-weight:800;
+  letter-spacing:.15em;
+  color:#625D4F;
+}
+
+
+/* Collection shop tile: matching Coming Soon treatment */
+.collection-page .shop-coming-art{
+  background:linear-gradient(145deg,#F0DDDA 0%,#E7DED0 52%,#DDE2D2 100%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:.55rem;
+  color:#625D4F;
+  text-align:center;
+}
+.collection-page .shop-coming-art strong{
+  font:italic 500 clamp(2.5rem,5vw,3.8rem)/1.05 'Cormorant Garamond',Georgia,serif;
+  color:#A8757E;
+}
+.collection-page .shop-coming-spark{
+  font-size:2.1rem;
+  line-height:1;
+  color:#A8757E;
+}
+.collection-page .shop-coming-art small{
+  font-size:.62rem;
+  font-weight:800;
+  letter-spacing:.15em;
+  color:#625D4F;
+}
+
+
+/* Illustrated collection destination buttons */
+.collection-page .portfolio-coming-art,
+.collection-page .shop-coming-art{
+  background:transparent;
+  padding:.45rem;
+}
+.collection-page .collection-button-art{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+  padding:.35rem;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  mix-blend-mode:normal;
+  transition:transform .28s ease;
+}
+.collection-page .portfolio-button-art{max-width:100%;max-height:100%}
+.collection-page .shop-button-art{max-width:100%;max-height:100%;padding:.15rem}
+.collection-page .collection-choice:hover .collection-button-art{
+  transform:scale(1.045) rotate(-1deg);
+}
+@media(prefers-reduced-motion:reduce){
+  .collection-page .collection-button-art{transition:none}
+  .collection-page .collection-choice:hover .collection-button-art{transform:none}
+}
+
+
+/* Homepage text refinements */
+.home-page .hero-phrase,.home-page .home-heading-phrase{white-space:nowrap}
+.home-page .hero-side-note{padding:1.2rem;text-align:center;gap:.25rem}
+.home-page .hero-side-note span{display:block;max-width:100%;font-size:clamp(1.15rem,1.7vw,1.45rem);line-height:1.15;overflow-wrap:normal;text-wrap:balance}
+.home-page .hero-side-note b{flex:0 0 auto}
+@media(max-width:760px){.home-page .hero-phrase,.home-page .home-heading-phrase{white-space:normal}}
+@media(min-width:761px){.home-page .home-hero h1{max-width:980px}}
+
+
+/* Homepage studio note: give “your ideas, brought to life” a clearer focal point */
+.home-page .showcase-note{
+  left:50%;
+  bottom:-.35rem;
+  width:clamp(205px,24vw,250px);
+  min-height:104px;
+  height:auto;
+  padding:1rem 1.35rem;
+  border-radius:48% 52% 46% 54% / 52% 44% 56% 48%;
+  background:#A8757E;
+  color:#FFF9F4;
+  font-size:clamp(1.75rem,2.5vw,2.15rem);
+  line-height:1.08;
+  text-wrap:balance;
+  transform:translateX(-50%) rotate(-5deg);
+  box-shadow:0 7px 0 #625D4F20,0 12px 24px #625D4F18;
+  z-index:2;
+}
+@media(max-width:560px){
+  .home-page .showcase-note{
+    width:min(100%,290px);
+    min-height:0;
+    padding:.85rem 1.25rem;
+    margin:.4rem auto 0;
+    font-size:1.8rem;
+    transform:rotate(-3deg);
+  }
+}
+
+
+/* Homepage refinements: keep the headline phrases together at every viewport */
+.home-page .hero-phrase,
+.home-page .home-heading-phrase{
+  display:inline-block;
+  white-space:nowrap;
+}
+
+/* Turn the hero note into a clear, playful thought bubble */
+.home-page .hero-side-note{
+  width:218px;
+  height:132px;
+  right:6%;
+  bottom:9%;
+  padding:1rem 1.25rem;
+  border:0;
+  border-radius:46% 54% 49% 51% / 55% 48% 52% 45%;
+  background:#E7DED0;
+  color:#625D4F;
+  box-shadow:0 9px 0 #342a3018,0 16px 28px #342a3028;
+  transform:rotate(6deg);
+  font-size:1.75rem;
+  line-height:1.08;
+  z-index:2;
+}
+.home-page .hero-side-note::before,
+.home-page .hero-side-note::after{
+  content:"";
+  position:absolute;
+  display:block;
+  border-radius:50%;
+  background:#E7DED0;
+  box-shadow:0 4px 8px #342a3010;
+}
+.home-page .hero-side-note::before{
+  width:23px;
+  height:23px;
+  left:25px;
+  bottom:-17px;
+}
+.home-page .hero-side-note::after{
+  width:12px;
+  height:12px;
+  left:10px;
+  bottom:-34px;
+}
+.home-page .hero-side-note span{
+  max-width:100%;
+  font-size:1.45rem;
+  line-height:1.12;
+  color:#625D4F;
+}
+.home-page .hero-side-note b{
+  color:#A8757E;
+  font-size:1.45rem;
+  margin-top:.1rem;
+}
+
+/* Give the showcase phrase its own row beneath the two cards */
+.home-page .mini-showcase{
+  row-gap:1.1rem;
+  padding-bottom:.5rem;
+}
+.home-page .showcase-note{
+  position:relative;
+  grid-column:1 / -1;
+  justify-self:center;
+  left:auto;
+  bottom:auto;
+  width:clamp(205px,24vw,250px);
+  min-height:94px;
+  height:auto;
+  margin:.35rem 0 0;
+  padding:.9rem 1.35rem;
+  border-radius:48% 52% 46% 54% / 52% 44% 56% 48%;
+  background:#A8757E;
+  color:#FFF9F4;
+  font-size:clamp(1.75rem,2.5vw,2.15rem);
+  line-height:1.08;
+  text-align:center;
+  text-wrap:balance;
+  transform:rotate(-5deg);
+  box-shadow:0 7px 0 #625D4F20,0 12px 24px #625D4F18;
+  z-index:2;
+}
+
+/* Keep the thought bubble tucked neatly into the hero on phones */
+@media(max-width:760px){
+  .home-page .hero-phrase,
+  .home-page .home-heading-phrase{white-space:nowrap}
+  .home-page .hero-side-note{
+    width:154px;
+    height:96px;
+    right:5%;
+    bottom:5%;
+    padding:.7rem .8rem;
+    font-size:1.3rem;
+  }
+  .home-page .hero-side-note span{font-size:1.05rem}
+  .home-page .hero-side-note b{font-size:1.1rem}
+  .home-page .home-hero{padding-bottom:8rem}
+}
+@media(max-width:560px){
+  .home-page .showcase-note{
+    width:min(100%,250px);
+    min-height:88px;
+    margin:.3rem auto 0;
+    padding:.8rem 1.1rem;
+    font-size:1.75rem;
+    transform:rotate(-3deg);
+  }
+}
+
+
+/* Hero headline: place “that feels like you” together on the same line */
+.home-page .home-hero h1 .hero-phrase{
+  display:block;
+  white-space:nowrap;
+}
+.home-page .home-hero h1 .hero-phrase .script-accent{
+  display:inline;
+  white-space:nowrap;
+  font-size:clamp(2.35rem,5.1vw,4.35rem);
+  vertical-align:baseline;
+}
+@media(max-width:560px){
+  .home-page .home-hero h1 .hero-phrase{
+    white-space:normal;
+  }
+  .home-page .home-hero h1 .hero-phrase .script-accent{
+    display:inline;
+    font-size:clamp(2.1rem,8vw,3rem);
+  }
+}
+
+
+/* Homepage offerings heading: keep “a lovely home.” together on one line */
+.home-page .home-section-copy h2 .home-heading-phrase{
+  display:inline-block;
+  white-space:nowrap;
+}
+.home-page .home-section-copy h2 .home-heading-phrase .script-accent{
+  display:inline;
+  margin:0;
+  white-space:nowrap;
+}
