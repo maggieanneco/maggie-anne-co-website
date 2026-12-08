@@ -1018,3 +1018,23 @@ h1,h2,h3{color:#625D4F}
     padding:1.45rem;
   }
 }
+
+
+/* Center the About portrait and its caption on small screens */
+@media(max-width:560px){
+  .about-photo-composition{
+    padding:0 0 1.8rem;
+    margin-inline:auto;
+  }
+  .photo-main{
+    width:100%;
+    margin-inline:auto;
+  }
+  .photo-caption{
+    left:50%;
+    right:auto;
+    transform:translateX(-50%) rotate(-5deg);
+    white-space:nowrap;
+    text-align:center;
+  }
+}
