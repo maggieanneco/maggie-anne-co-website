@@ -824,3 +824,116 @@ h1,h2,h3{color:#625D4F}
     transform:rotate(-3deg);
   }
 }
+
+
+/* Homepage refinements: keep the headline phrases together at every viewport */
+.home-page .hero-phrase,
+.home-page .home-heading-phrase{
+  display:inline-block;
+  white-space:nowrap;
+}
+
+/* Turn the hero note into a clear, playful thought bubble */
+.home-page .hero-side-note{
+  width:218px;
+  height:132px;
+  right:6%;
+  bottom:9%;
+  padding:1rem 1.25rem;
+  border:0;
+  border-radius:46% 54% 49% 51% / 55% 48% 52% 45%;
+  background:#E7DED0;
+  color:#625D4F;
+  box-shadow:0 9px 0 #342a3018,0 16px 28px #342a3028;
+  transform:rotate(6deg);
+  font-size:1.75rem;
+  line-height:1.08;
+  z-index:2;
+}
+.home-page .hero-side-note::before,
+.home-page .hero-side-note::after{
+  content:"";
+  position:absolute;
+  display:block;
+  border-radius:50%;
+  background:#E7DED0;
+  box-shadow:0 4px 8px #342a3010;
+}
+.home-page .hero-side-note::before{
+  width:23px;
+  height:23px;
+  left:25px;
+  bottom:-17px;
+}
+.home-page .hero-side-note::after{
+  width:12px;
+  height:12px;
+  left:10px;
+  bottom:-34px;
+}
+.home-page .hero-side-note span{
+  max-width:100%;
+  font-size:1.45rem;
+  line-height:1.12;
+  color:#625D4F;
+}
+.home-page .hero-side-note b{
+  color:#A8757E;
+  font-size:1.45rem;
+  margin-top:.1rem;
+}
+
+/* Give the showcase phrase its own row beneath the two cards */
+.home-page .mini-showcase{
+  row-gap:1.1rem;
+  padding-bottom:.5rem;
+}
+.home-page .showcase-note{
+  position:relative;
+  grid-column:1 / -1;
+  justify-self:center;
+  left:auto;
+  bottom:auto;
+  width:clamp(205px,24vw,250px);
+  min-height:94px;
+  height:auto;
+  margin:.35rem 0 0;
+  padding:.9rem 1.35rem;
+  border-radius:48% 52% 46% 54% / 52% 44% 56% 48%;
+  background:#A8757E;
+  color:#FFF9F4;
+  font-size:clamp(1.75rem,2.5vw,2.15rem);
+  line-height:1.08;
+  text-align:center;
+  text-wrap:balance;
+  transform:rotate(-5deg);
+  box-shadow:0 7px 0 #625D4F20,0 12px 24px #625D4F18;
+  z-index:2;
+}
+
+/* Keep the thought bubble tucked neatly into the hero on phones */
+@media(max-width:760px){
+  .home-page .hero-phrase,
+  .home-page .home-heading-phrase{white-space:nowrap}
+  .home-page .hero-side-note{
+    width:154px;
+    height:96px;
+    right:5%;
+    bottom:5%;
+    padding:.7rem .8rem;
+    font-size:1.3rem;
+  }
+  .home-page .hero-side-note span{font-size:1.05rem}
+  .home-page .hero-side-note b{font-size:1.1rem}
+  .home-page .home-hero{padding-bottom:8rem}
+}
+@media(max-width:560px){
+  .home-page .showcase-note{
+    width:min(100%,250px);
+    min-height:88px;
+    margin:.3rem auto 0;
+    padding:.8rem 1.1rem;
+    font-size:1.75rem;
+    transform:rotate(-3deg);
+  }
+}
