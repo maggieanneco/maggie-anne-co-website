@@ -959,3 +959,15 @@ h1,h2,h3{color:#625D4F}
     font-size:clamp(2.1rem,8vw,3rem);
   }
 }
+
+
+/* Homepage offerings heading: keep “a lovely home.” together on one line */
+.home-page .home-section-copy h2 .home-heading-phrase{
+  display:inline-block;
+  white-space:nowrap;
+}
+.home-page .home-section-copy h2 .home-heading-phrase .script-accent{
+  display:inline;
+  margin:0;
+  white-space:nowrap;
+}
