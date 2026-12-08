@@ -754,3 +754,34 @@ h1,h2,h3{color:#625D4F}
   letter-spacing:.15em;
   color:#625D4F;
 }
+
+
+/* Illustrated collection destination buttons */
+.collection-page .portfolio-coming-art,
+.collection-page .shop-coming-art{
+  background:transparent;
+  padding:.45rem;
+}
+.collection-page .collection-button-art{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+  padding:.35rem;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  mix-blend-mode:normal;
+  transition:transform .28s ease;
+}
+.collection-page .portfolio-button-art{max-width:100%;max-height:100%}
+.collection-page .shop-button-art{max-width:100%;max-height:100%;padding:.15rem}
+.collection-page .collection-choice:hover .collection-button-art{
+  transform:scale(1.045) rotate(-1deg);
+}
+@media(prefers-reduced-motion:reduce){
+  .collection-page .collection-button-art{transition:none}
+  .collection-page .collection-choice:hover .collection-button-art{transform:none}
+}
