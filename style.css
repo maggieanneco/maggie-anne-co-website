@@ -794,3 +794,33 @@ h1,h2,h3{color:#625D4F}
 .home-page .hero-side-note b{flex:0 0 auto}
 @media(max-width:760px){.home-page .hero-phrase,.home-page .home-heading-phrase{white-space:normal}}
 @media(min-width:761px){.home-page .home-hero h1{max-width:980px}}
+
+
+/* Homepage studio note: give “your ideas, brought to life” a clearer focal point */
+.home-page .showcase-note{
+  left:50%;
+  bottom:-.35rem;
+  width:clamp(205px,24vw,250px);
+  min-height:104px;
+  height:auto;
+  padding:1rem 1.35rem;
+  border-radius:48% 52% 46% 54% / 52% 44% 56% 48%;
+  background:#A8757E;
+  color:#FFF9F4;
+  font-size:clamp(1.75rem,2.5vw,2.15rem);
+  line-height:1.08;
+  text-wrap:balance;
+  transform:translateX(-50%) rotate(-5deg);
+  box-shadow:0 7px 0 #625D4F20,0 12px 24px #625D4F18;
+  z-index:2;
+}
+@media(max-width:560px){
+  .home-page .showcase-note{
+    width:min(100%,290px);
+    min-height:0;
+    padding:.85rem 1.25rem;
+    margin:.4rem auto 0;
+    font-size:1.8rem;
+    transform:rotate(-3deg);
+  }
+}
