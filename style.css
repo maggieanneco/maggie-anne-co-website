@@ -1046,3 +1046,38 @@ h1,h2,h3{color:#625D4F}
     object-position:50% 58%;
   }
 }
+
+
+/* Scalloped portrait label */
+.photo-face-badge{
+  top:8%;
+  right:-.45rem;
+  bottom:auto;
+  left:auto;
+  width:112px;
+  height:112px;
+  padding:14px;
+  border:2px solid #A8757E;
+  border-radius:42% 48% 43% 50% / 48% 42% 52% 46%;
+  background:
+    radial-gradient(circle at 50% 0%, #E7DED0 8px, transparent 8.5px) 0 0/22px 22px,
+    #FFF9F4;
+  color:#625D4F;
+  font:400 1.05rem/1.12 'Parisienne',cursive;
+  box-shadow:0 4px 0 #A8757E22;
+  transform:rotate(8deg);
+  display:grid;
+  place-content:center;
+  text-align:center;
+  z-index:3;
+}
+@media(max-width:560px){
+  .photo-face-badge{
+    top:7%;
+    right:-.25rem;
+    width:94px;
+    height:94px;
+    padding:10px;
+    font-size:.95rem;
+  }
+}
