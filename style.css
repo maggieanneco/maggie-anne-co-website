@@ -1120,3 +1120,17 @@ h1,h2,h3{color:#625D4F}
   background:#FFF9F4;
   clip-path:polygon(50% 0%,55% 4%,61% 1%,65% 7%,72% 5%,75% 12%,82% 13%,83% 21%,90% 24%,88% 32%,95% 38%,91% 45%,100% 50%,95% 56%,98% 63%,91% 68%,92% 76%,84% 79%,82% 87%,74% 87%,69% 95%,62% 92%,56% 100%,50% 95%,43% 100%,37% 93%,29% 96%,25% 88%,17% 88%,16% 80%,8% 77%,10% 69%,2% 64%,6% 56%,0% 50%,6% 44%,2% 36%,10% 31%,8% 23%,16% 20%,18% 12%,26% 13%,31% 5%,38% 8%,44% 1%);
 }
+
+
+/* Replace the angular badge edge with a soft, rounded seal-style scallop */
+.photo-face-badge{
+  background:#FFF9F4;
+  border:2px solid #A8757E;
+  border-radius:50%;
+  clip-path:none;
+  filter:none;
+  outline:0;
+  box-shadow:0 4px 0 #A8757E22;
+}
+.photo-face-badge::before,
+.photo-face-badge::after{content:none!important;display:none!important}
