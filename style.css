@@ -785,3 +785,12 @@ h1,h2,h3{color:#625D4F}
   .collection-page .collection-button-art{transition:none}
   .collection-page .collection-choice:hover .collection-button-art{transform:none}
 }
+
+
+/* Homepage text refinements */
+.home-page .hero-phrase,.home-page .home-heading-phrase{white-space:nowrap}
+.home-page .hero-side-note{padding:1.2rem;text-align:center;gap:.25rem}
+.home-page .hero-side-note span{display:block;max-width:100%;font-size:clamp(1.15rem,1.7vw,1.45rem);line-height:1.15;overflow-wrap:normal;text-wrap:balance}
+.home-page .hero-side-note b{flex:0 0 auto}
+@media(max-width:760px){.home-page .hero-phrase,.home-page .home-heading-phrase{white-space:normal}}
+@media(min-width:761px){.home-page .home-hero h1{max-width:980px}}
