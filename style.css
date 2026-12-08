@@ -937,3 +937,25 @@ h1,h2,h3{color:#625D4F}
     transform:rotate(-3deg);
   }
 }
+
+
+/* Hero headline: place “that feels like you” together on the same line */
+.home-page .home-hero h1 .hero-phrase{
+  display:block;
+  white-space:nowrap;
+}
+.home-page .home-hero h1 .hero-phrase .script-accent{
+  display:inline;
+  white-space:nowrap;
+  font-size:clamp(2.35rem,5.1vw,4.35rem);
+  vertical-align:baseline;
+}
+@media(max-width:560px){
+  .home-page .home-hero h1 .hero-phrase{
+    white-space:normal;
+  }
+  .home-page .home-hero h1 .hero-phrase .script-accent{
+    display:inline;
+    font-size:clamp(2.1rem,8vw,3rem);
+  }
+}
