@@ -982,3 +982,39 @@ h1,h2,h3{color:#625D4F}
 .photo-caption-panel strong{font-family:'Fraunces',Georgia,serif;font-size:1.35rem;font-weight:500}
 .photo-caption-panel small{display:block;font-size:.85rem;max-width:230px}
 .photo-grid .photo-index{z-index:2;color:#fffdf8;text-shadow:0 1px 6px #0008}
+
+
+/* Mobile About intro: tighter, calmer photo + story composition */
+@media(max-width:560px){
+  .about-intro{gap:1rem}
+  .about-photo-composition{
+    width:min(100%,390px);
+    margin:0 auto;
+    padding:0 .55rem 1.8rem 0;
+  }
+  .photo-main{
+    height:clamp(275px,78vw,330px);
+    min-height:0;
+    border-radius:44% 44% 18px 18px;
+  }
+  .photo-main .about-photo-image{
+    object-position:center 36%;
+  }
+  .photo-caption{
+    bottom:.05rem;
+    left:1rem;
+    font-size:1.55rem;
+    line-height:1;
+  }
+  .photo-sticker{
+    width:68px;
+    height:68px;
+    right:-.05rem;
+    top:9%;
+    font-size:.92rem;
+  }
+  .about-story{
+    margin-top:0;
+    padding:1.45rem;
+  }
+}
