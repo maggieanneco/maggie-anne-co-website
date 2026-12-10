@@ -971,3 +971,48 @@ h1,h2,h3{color:#625D4F}
   margin:0;
   white-space:nowrap;
 }
+
+
+/* Focused shop refinements: category shelves and Everyday */
+.shop-page .shop-category-everyday .everyday-category-art{
+  display:grid;
+  place-items:center;
+  height:150px;
+  border-radius:12px;
+  background:#DDE2D2;
+  color:#68745B;
+  font:400 4.5rem/1 'Parisienne',cursive;
+}
+.shop-page .shop-category-shelf{
+  scroll-margin-top:105px;
+  margin:3.5rem auto 0;
+  padding-top:2.5rem;
+  border-top:1px solid #A8757E45;
+}
+.shop-page .shop-shelf-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:1rem;
+  margin-bottom:1.4rem;
+}
+.shop-page .shop-shelf-heading h2{margin:.15rem 0 0}
+.shop-page .shop-shelf-heading .text-link{font-size:.85rem;white-space:nowrap}
+.shop-page .shop-empty-shelf{
+  padding:2rem clamp(1.2rem,3vw,2rem);
+  background:#FFF9F4;
+  border:1px solid #D6B1B155;
+  border-radius:18px;
+}
+.shop-page .shop-empty-shelf p:not(.eyebrow){
+  max-width:720px;
+  margin:.3rem 0 0;
+  color:#665D55;
+}
+.shop-page .shop-empty-shelf .shop-shelf-heading{margin-bottom:.55rem}
+.shop-page .shop-products>.section-heading{margin-bottom:2rem}
+.shop-page .shop-back{color:#FFF9F4;border-color:#D6B1B1}
+@media(max-width:560px){
+  .shop-page .shop-category-everyday .everyday-category-art{height:125px}
+  .shop-page .shop-shelf-heading{align-items:flex-start;flex-direction:column}
+}
