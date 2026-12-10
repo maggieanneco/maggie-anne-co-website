@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review your Maggie Anne Co. digital designs before checkout.">
+  <title>Your Cart | Maggie Anne Co.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="shop-page cart-page">
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Maggie Anne Co. home"><img src="assets/brand/Untitled%20design%20-%201.png" alt="Maggie Anne Co."></a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Work With Me</a><a href="collection.html">The Collection</a><a href="contact.html">Contact</a><a class="header-cart-link" href="cart.html" aria-current="page">Cart <span class="cart-count" aria-live="polite">0</span></a>
+  </nav>
+</header>
+<main>
+  <section class="hero shop-hero">
+    <div class="hero-inner">
+      <p class="eyebrow">A little something lovely</p>
+      <h1>Your <span class="script-accent">shopping cart.</span></h1>
+      <p class="hero-lede">Your favorite little finds, gathered in one place.</p>
+      <p><a class="text-link shop-back" href="products.html">← Keep browsing</a></p>
+    </div>
+  </section>
+  <section class="section cream">
+    <div class="section-inner cart-content">
+      <div id="cart-items" class="cart-items" aria-live="polite"></div>
+      <div id="cart-empty" class="shop-empty-state">
+        <p class="eyebrow">Nothing in the basket just yet</p>
+        <h2>Your cart is waiting for something lovely.</h2>
+        <p>Browse the shop and add a favorite when you find one.</p>
+        <a class="btn" href="products.html">Browse all designs</a>
+      </div>
+      <aside id="cart-summary" class="cart-summary" hidden>
+        <div class="cart-subtotal-row"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+        <p>Digital products only. No shipping costs.</p>
+        <a class="btn cart-checkout-button" id="cart-checkout" href="https://square.link/u/FM2YT6lg" target="_blank" rel="noopener noreferrer">Continue to Checkout</a>
+        <p class="cart-checkout-note">Checkout is securely completed through Square. Your digital file will be delivered by email.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-mark">Maggie Anne Co.</div><p>Thoughtfully designed. Personally crafted.</p><p>© <span id="year"></span> Maggie Anne Co.</p></footer>
+</body>
+</html>
