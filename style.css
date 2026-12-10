@@ -1037,3 +1037,27 @@ h1,h2,h3{color:#625D4F}
  .product-listing-page .product-filter-list{gap:.5rem}
  .product-listing-page .product-filter-list a{font-size:.8rem;padding:.5rem .8rem}
 }
+
+
+/* Maggie Anne Co. cart */
+.header-cart-link{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-size:.88rem;font-weight:800;color:var(--plum);white-space:nowrap}
+.cart-count{display:inline-grid;place-items:center;min-width:1.45rem;height:1.45rem;padding:0 .35rem;border-radius:50%;background:var(--rose);color:var(--plum);font-size:.75rem}
+.add-to-cart-button{font:inherit;cursor:pointer}
+.add-to-cart-button.added-to-cart{background:var(--sage);border-color:var(--sage)}
+.cart-content{max-width:900px}
+.cart-items{display:grid;gap:1rem}
+.cart-line-item{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:1.4rem;align-items:center;padding:1.2rem;background:#FFF9F4;border:1px solid #D6B1B155;border-radius:20px}
+.cart-line-item>img{width:100%;max-height:220px;object-fit:contain;background:#FFF9F4;border-radius:12px}
+.cart-line-copy h2{font-size:clamp(1.4rem,3vw,2rem);margin:.2rem 0 .45rem}
+.cart-line-copy p{margin:.2rem 0}
+.cart-line-price{font-weight:800}
+.cart-line-quantity{font-size:.9rem;color:#665D55}
+.cart-remove-button{margin-top:.7rem;padding:0;border:0;border-bottom:1px solid #A8757E;background:transparent;color:#A8757E;font:800 .88rem 'Nunito Sans',sans-serif;cursor:pointer}
+.cart-summary{max-width:440px;margin:1.5rem 0 0 auto;padding:1.5rem;background:#FFF9F4;border:1px solid #D6B1B155;border-radius:18px}
+.cart-subtotal-row{display:flex;justify-content:space-between;gap:1rem;font-size:1.15rem}
+.cart-subtotal-row strong{font:600 1.5rem 'Fraunces',serif}
+.cart-summary>p{font-size:.86rem;color:#665D55}
+.cart-checkout-button{display:block;text-align:center}
+.cart-checkout-note{font-size:.78rem!important}
+.cart-checkout-button.checkout-not-ready{opacity:.7}
+@media(max-width:560px){.cart-line-item{grid-template-columns:105px 1fr;gap:.85rem;padding:.8rem}.cart-line-item>img{max-height:160px}.cart-summary{margin-left:0}}
